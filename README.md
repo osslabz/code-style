@@ -1,5 +1,7 @@
 # code-style
 
+[![License](https://img.shields.io/github/license/osslabz/code-style)](LICENSE)
+
 The shared Java formatting profile for osslabz projects, in two forms: `osslabz-intellij.xml` is
 an IntelliJ code scheme, `osslabz-java-style-eclipse.xml` an Eclipse formatter profile. Both are
 named `osslabz` and agree on the settings that matter: four-space indent, a 210-column line width,
