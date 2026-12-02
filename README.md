@@ -23,9 +23,3 @@ IDE:
     </java>
 </configuration>
 ```
-
-## State
-
-Unchanged since July 2023, and nothing uses it. No build in osslabz, peekaboot-org or codelabz-net
-applies either file, and the one Spotless block that ever pointed at them is commented out. Import
-it by hand or ignore it.
